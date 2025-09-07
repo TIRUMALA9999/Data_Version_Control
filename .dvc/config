@@ -1,2 +1,6 @@
+[core]
+    remote = myremote
 ['remote "myremote"']
     url = gdrive://1U1TPb9T_nT1Yb1zVMF-F0HOT7ExtZrpa
+    gdrive_use_service_account = true
+    gdrive_service_account_json_file_path = D:\dvc_guide\dvc-drive-project-471321-990b7c8567ce.json
